@@ -1,17 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="PulseRun Core">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PulseRun Documentation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b0b1a"/>
-      <stop offset="100%" stop-color="#1a0933"/>
+      <stop offset="0%" stop-color="#09091a"/>
+      <stop offset="100%" stop-color="#230a45"/>
     </linearGradient>
     <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#7D00FF"/>
       <stop offset="100%" stop-color="#FF4DA6"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7D00FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7D00FF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="280" fill="url(#bg)"/>
-  <polyline points="60,150 200,150 250,80 300,210 350,110 400,180 450,150 560,150"
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1030" cy="60" r="220" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200"/>
+    <path d="M200 0 V300 M400 0 V300 M600 0 V300 M800 0 V300 M1000 0 V300"/>
+  </g>
+  <polyline points="70,160 190,160 235,95 280,220 330,115 378,185 425,160 540,160"
             fill="none" stroke="url(#pulse)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="600" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">PulseRun Core</text>
-  <text x="602" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#b9a7d8">Pay-per-run escrow &amp; settlement on Stellar</text>
+  <text x="595" y="145" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">PulseRun</text>
+  <text x="598" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#c7b5e8">Pay-per-run compute &amp; CI on Stellar</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="598" y="218" width="165" height="34" rx="17" fill="#7D00FF" fill-opacity="0.22" stroke="#7D00FF" stroke-opacity="0.65"/>
+    <text x="615" y="240" fill="#d9c8ff">pulserun-core</text>
+    <rect x="778" y="218" width="180" height="34" rx="17" fill="#FF4DA6" fill-opacity="0.18" stroke="#FF4DA6" stroke-opacity="0.65"/>
+    <text x="795" y="240" fill="#ffd1e8">pulserun-client</text>
+  </g>
 </svg>

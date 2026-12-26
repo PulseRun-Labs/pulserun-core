@@ -1,0 +1,289 @@
+/* PulseRun documentation theme — applies to light, navy, and other mdBook themes. */
+
+:root {
+  --pr-purple: #7d00ff;
+  --pr-pink: #ff4da6;
+  --pr-gradient: linear-gradient(135deg, #7d00ff 0%, #ff4da6 100%);
+  --pr-radius: 14px;
+  --pr-border: var(--table-border-color, rgba(128, 128, 128, 0.25));
+}
+
+html.navy {
+  --pr-purple: #b07bff;
+  --pr-pink: #ff7bc0;
+}
+
+/* Typography and page rhythm */
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+}
+
+.content main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+
+.content h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-top: 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--pr-border);
+  border-image: var(--pr-gradient) 1;
+}
+
+.content h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-top: 2.4rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--pr-border);
+}
+
+.content h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 1.8rem;
+}
+
+.content a {
+  text-underline-offset: 2px;
+}
+
+.content a:hover {
+  color: var(--pr-purple);
+}
+
+/* Header */
+
+.menu-bar {
+  border-bottom: 1px solid var(--pr-border);
+}
+
+.menu-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: var(--pr-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Sidebar */
+
+.sidebar {
+  border-right: 1px solid var(--pr-border);
+}
+
+.part-title {
+  list-style: none;
+  margin: 1.1rem 0 0.35rem;
+  padding: 0 0.65rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pr-purple);
+}
+
+.sidebar .sidebar-scrollbox {
+  padding: 1rem 0.75rem 2rem;
+}
+
+.chapter li.chapter-item {
+  margin: 0.15rem 0;
+  line-height: 1.4;
+}
+
+.chapter li a {
+  display: block;
+  padding: 0.35rem 0.65rem;
+  border-radius: 8px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.chapter li a:hover {
+  background: rgba(125, 0, 255, 0.1);
+  color: var(--pr-purple);
+}
+
+.chapter li a.active {
+  background: linear-gradient(90deg, rgba(125, 0, 255, 0.18), rgba(255, 77, 166, 0.1));
+  box-shadow: inset 3px 0 0 var(--pr-purple);
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.chapter li.chapter-item.expanded > a {
+  font-weight: 700;
+}
+
+/* Code, tables, quotes */
+
+pre {
+  border-radius: 10px;
+  border: 1px solid var(--pr-border);
+  box-shadow: 0 6px 18px -14px rgba(125, 0, 255, 0.7);
+}
+
+:not(pre) > code {
+  border-radius: 6px;
+  padding: 0.12em 0.35em;
+}
+
+.content table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--pr-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.content table th {
+  background: linear-gradient(135deg, rgba(125, 0, 255, 0.14), rgba(255, 77, 166, 0.1));
+  font-weight: 700;
+}
+
+.content table tr:hover td {
+  background: rgba(125, 0, 255, 0.05);
+}
+
+blockquote {
+  border-left: 4px solid var(--pr-purple);
+  border-radius: 0 10px 10px 0;
+  padding: 0.75rem 1rem;
+}
+
+/* Hero, action buttons, and repository cards */
+
+.pr-hero {
+  margin: 0 0 1.25rem;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--pr-border);
+  background: #0b0b1a;
+  box-shadow: 0 24px 48px -28px rgba(125, 0, 255, 0.75);
+}
+
+.pr-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.pr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid var(--pr-border);
+  color: var(--fg) !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.pr-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--pr-purple);
+  box-shadow: 0 10px 22px -14px rgba(125, 0, 255, 0.8);
+}
+
+.pr-btn-primary {
+  background: var(--pr-gradient);
+  border-color: transparent;
+  color: #ffffff !important;
+  box-shadow: 0 10px 24px -12px rgba(125, 0, 255, 0.85);
+}
+
+.pr-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.pr-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border-radius: var(--pr-radius);
+  border: 1px solid var(--pr-border);
+  background: var(--quote-bg, rgba(125, 0, 255, 0.04));
+  color: var(--fg) !important;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.pr-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--pr-purple);
+  box-shadow: 0 16px 32px -20px rgba(125, 0, 255, 0.75);
+}
+
+.pr-card-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pr-purple);
+}
+
+.pr-card h3 {
+  margin: 0.35rem 0 0.5rem;
+  padding: 0;
+  border: none;
+  color: inherit;
+  font-size: 1.15rem;
+}
+
+.pr-card p {
+  margin: 0;
+  font-size: 0.94rem;
+  opacity: 0.92;
+}
+
+.pr-card-link {
+  margin-top: 0.9rem;
+  font-weight: 600;
+  color: var(--pr-purple);
+}
+
+/* Small screens */
+
+@media (max-width: 700px) {
+  .content main {
+    padding: 1rem 0.85rem 3rem;
+  }
+
+  .content h1 {
+    font-size: 1.7rem;
+  }
+
+  .content h2 {
+    font-size: 1.3rem;
+  }
+
+  .pr-actions {
+    gap: 0.5rem;
+  }
+
+  .pr-btn {
+    padding: 0.55rem 0.95rem;
+    font-size: 0.9rem;
+  }
+}
